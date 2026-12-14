@@ -1,0 +1,10 @@
+{
+  "type": "Item",
+  "name": "uranium",
+  "localizedName": "Uranium",
+  "description": "Logam berat ber radioaktivitas tinggi untuk energi dan persenjataan.",
+  "color": "52e86b",
+  "cost": 1.6,
+  "hardness": 6,
+  "radioactivity": 1.4
+}

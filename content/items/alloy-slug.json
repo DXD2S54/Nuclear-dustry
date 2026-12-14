@@ -1,0 +1,11 @@
+{
+  "name": "alloy-slug",
+  "localizedName": "Alloy Slug",
+  "description": "Proyektil paduan logam padat untuk Uranium Railgun. Meluncur cepat dan mampu menembus banyak musuh dalam satu jalur tembakan.",
+  "color": "e09f3e",
+  "radioactivity": 0.1,
+  "explosiveness": 0.2,
+  "hardness": 3,
+  "cost": 1.8,
+  "research": "uranium-drill"
+}

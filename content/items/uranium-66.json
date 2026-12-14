@@ -1,0 +1,9 @@
+{
+  "type": "Item",
+  "name": "uranium-66",
+  "localizedName": "Uranium (66.66%)",
+  "description": "Uranium hasil pemurnian tahap lanjut dengan kadar kemurnian 66,66%.",
+  "color": "8aff9c",
+  "cost": 3.2,
+  "radioactivity": 2.2
+}

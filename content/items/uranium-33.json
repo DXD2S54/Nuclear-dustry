@@ -1,0 +1,9 @@
+{
+  "type": "Item",
+  "name": "uranium-33",
+  "localizedName": "Uranium (33.33%)",
+  "description": "Uranium hasil pemurnian tahap awal dengan kadar kemurnian 33,33%.",
+  "color": "6eff84",
+  "cost": 2.4,
+  "radioactivity": 1.8
+}

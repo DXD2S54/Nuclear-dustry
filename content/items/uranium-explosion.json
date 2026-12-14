@@ -1,0 +1,11 @@
+{
+  "name": "uranium-explosion",
+  "localizedName": "Uranium Explosion",
+  "description": "Hulu ledak uranium berdaya hancur tinggi untuk Uranium Railgun. Menembak lebih lambat namun menghasilkan ledakan area (AOE) yang luas dan mematikan.",
+  "color": "39e650",
+  "radioactivity": 1.4,
+  "explosiveness": 1.5,
+  "hardness": 2,
+  "cost": 2.2,
+  "research": "uranium-drill"
+}

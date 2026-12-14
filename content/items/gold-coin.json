@@ -1,0 +1,9 @@
+{
+  "type": "item",
+  "name": "gold-coin",
+  "localizedName": "Koin Emas",
+  "description": "Mata uang koin emas yang dicetak dari emas untuk ditukar dengan material di blok penukar.",
+  "color": "f4b400",
+  "hardness": 1,
+  "cost": 1.5
+}

@@ -1,0 +1,9 @@
+{
+  "type": "Item",
+  "name": "uranium-99",
+  "localizedName": "Uranium (99.99%)",
+  "description": "Uranium dengan kemurnian ultra-tinggi 99,99% untuk pembangkit daya nuklir skala ekstrem dan senjata nuklir.",
+  "color": "c8ffce",
+  "cost": 4.5,
+  "radioactivity": 2.8
+}

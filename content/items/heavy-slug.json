@@ -1,0 +1,8 @@
+{
+  "type": "Item",
+  "name": "heavy-slug",
+  "localizedName": "Heavy Slug",
+  "description": "Proyektil kaliber besar berbahan ruby dan bubuk mesiu.",
+  "color": "ff3b5c",
+  "cost": 1.2
+}
