@@ -1,0 +1,40 @@
+{
+  "type": "ItemTurret",
+  "name": "ruby-minigun",
+  "localizedName": "Ruby Minigun",
+  "description": "Minigun berkecepatan tembak ekstrem dengan kapasitas amunisi besar untuk peluru kaliber besar.",
+  "size": 3,
+  "health": 1600,
+  "range": 250,
+  "reload": 2,
+  "maxAmmo": 200,
+  "ammoPerShot": 1,
+  "rotateSpeed": 5,
+  "inaccuracy": 2,
+  "targetAir": true,
+  "targetGround": true,
+  "shootSound": "minigun",
+  "requirements": [
+    { "item": "copper", "amount": 150 },
+    { "item": "lead", "amount": 120 },
+    { "item": "graphite", "amount": 90 },
+    { "item": "titanium", "amount": 60 }
+  ],
+  "category": "turret",
+  "research": "ruby-turret",
+  "ammoTypes": {
+    "heavy-slug": {
+      "type": "BasicBulletType",
+      "speed": 10,
+      "damage": 50,
+      "splashDamage": 25,
+      "splashDamageRadius": 24,
+      "lifetime": 22,
+      "width": 10,
+      "height": 16,
+      "ammoMultiplier": 4,
+      "frontColor": "ff3b5c",
+      "backColor": "9e1932"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "OreBlock",
+  "name": "ore-gold",
+  "itemDrop": "gold",
+  "oreDefault": false,
+  "oreScale": 0.45,
+  "oreThreshold": 0.86
+}

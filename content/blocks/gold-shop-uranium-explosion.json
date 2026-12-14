@@ -1,0 +1,31 @@
+{
+  "type": "GenericCrafter",
+  "name": "gold-shop-uranium-explosion",
+  "localizedName": "Toko Uranium Explosion",
+  "description": "Menukarkan Koin Emas berharga tinggi menjadi Uranium Explosion.",
+  "size": 2,
+  "health": 1300,
+  "hasItems": true,
+  "hasPower": false,
+  "craftTime": 100,
+  "itemCapacity": 20,
+  "consumes": {
+    "items": {
+      "items": [
+        { "item": "gold-coin", "amount": 20 }
+      ]
+    }
+  },
+  "outputItem": {
+    "item": "uranium-explosion",
+    "amount": 2
+  },
+  "requirements": [
+    { "item": "titanium", "amount": 150 },
+    { "item": "graphite", "amount": 120 },
+    { "item": "ruby", "amount": 50 },
+    { "item": "uranium-33", "amount": 25 }
+  ],
+  "category": "crafting",
+  "research": "coin-press"
+}

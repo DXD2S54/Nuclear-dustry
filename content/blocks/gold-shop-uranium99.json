@@ -1,0 +1,31 @@
+{
+  "type": "GenericCrafter",
+  "name": "gold-shop-uranium99",
+  "localizedName": "Toko Uranium 99,99%",
+  "description": "Menukarkan Koin Emas dalam jumlah besar menjadi Uranium 99,99%.",
+  "size": 2,
+  "health": 1250,
+  "hasItems": true,
+  "hasPower": false,
+  "craftTime": 55,
+  "itemCapacity": 15,
+  "consumes": {
+    "items": {
+      "items": [
+        { "item": "gold-coin", "amount": 15 }
+      ]
+    }
+  },
+  "outputItem": {
+    "item": "uranium-99",
+    "amount": 2
+  },
+  "requirements": [
+    { "item": "titanium", "amount": 140 },
+    { "item": "graphite", "amount": 110 },
+    { "item": "ruby", "amount": 45 },
+    { "item": "uranium-33", "amount": 20 }
+  ],
+  "category": "crafting",
+  "research": "coin-press"
+}

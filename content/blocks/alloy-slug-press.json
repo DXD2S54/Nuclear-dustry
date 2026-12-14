@@ -1,0 +1,32 @@
+{
+  "type": "GenericCrafter",
+  "name": "alloy-slug-press",
+  "localizedName": "Alloy Slug Press",
+  "description": "Mencetak proyektil paduan logam Alloy Slug berdaya tembus tinggi dari Surge Alloy, Titanium, dan Ruby.",
+  "size": 3,
+  "health": 1250,
+  "hasItems": true,
+  "hasPower": true,
+  "craftTime": 75,
+  "outputItem": {
+    "item": "alloy-slug",
+    "amount": 2
+  },
+  "consumes": {
+    "power": 20,
+    "items": {
+      "items": [
+        { "item": "surge-alloy", "amount": 4 },
+        { "item": "titanium", "amount": 5 },
+        { "item": "ruby", "amount": 5 }
+      ]
+    }
+  },
+  "requirements": [
+    { "item": "titanium", "amount": 130 },
+    { "item": "graphite", "amount": 110 },
+    { "item": "ruby", "amount": 40 }
+  ],
+  "category": "crafting",
+  "research": "uranium-drill"
+}

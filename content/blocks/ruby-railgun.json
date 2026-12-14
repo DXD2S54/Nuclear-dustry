@@ -1,0 +1,38 @@
+{
+  "type": "ItemTurret",
+  "name": "ruby-railgun",
+  "localizedName": "Ruby Railgun",
+  "description": "Menembakkan proyektil ruby berenergi listrik tinggi untuk target darat dan udara dengan damage masif.",
+  "size": 3,
+  "health": 1400,
+  "range": 350,
+  "reload": 75,
+  "rotateSpeed": 2.5,
+  "targetAir": true,
+  "targetGround": true,
+  "consumes": {
+    "power": 30
+  },
+  "requirements": [
+    { "item": "copper", "amount": 120 },
+    { "item": "lead", "amount": 90 },
+    { "item": "graphite", "amount": 80 }
+  ],
+  "category": "turret",
+  "research": "ruby-turret",
+  "researchCostMultiplier": 1.2,
+  "ammoTypes": {
+    "ruby": {
+      "type": "BasicBulletType",
+      "speed": 18,
+      "damage": 600,
+      "lifetime": 16,
+      "width": 10,
+      "height": 22,
+      "pierce": true,
+      "pierceCap": 4,
+      "frontColor": "ff3b5c",
+      "backColor": "ff9eb0"
+    }
+  }
+}

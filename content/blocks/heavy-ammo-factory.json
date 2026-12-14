@@ -1,0 +1,27 @@
+{
+  "type": "GenericCrafter",
+  "name": "heavy-ammo-factory",
+  "localizedName": "Heavy Ammo Factory",
+  "description": "Mencetak peluru kaliber besar dari ruby dan bubuk mesiu.",
+  "size": 3,
+  "health": 900,
+  "hasPower": true,
+  "hasItems": true,
+  "craftTime": 60,
+  "outputItem": { "item": "heavy-slug", "amount": 3 },
+  "consumes": {
+    "power": 8,
+    "items": {
+      "items": [
+        { "item": "ruby", "amount": 2 },
+        { "item": "gunpowder", "amount": 2 }
+      ]
+    }
+  },
+  "requirements": [
+    { "item": "lead", "amount": 80 },
+    { "item": "graphite", "amount": 60 },
+    { "item": "titanium", "amount": 40 }
+  ],
+  "category": "crafting"
+}

@@ -1,0 +1,19 @@
+{
+  "type": "Drill",
+  "name": "uranium-drill",
+  "localizedName": "Uranium Drill",
+  "description": "Bor berpelindung khusus untuk menambang bijih uranium beradioaktivitas tinggi.",
+  "size": 3,
+  "health": 850,
+  "tier": 6,
+  "drillTime": 180,
+  "consumes": {
+    "power": 12
+  },
+  "requirements": [
+    { "item": "lead", "amount": 90 },
+    { "item": "graphite", "amount": 75 },
+    { "item": "titanium", "amount": 60 }
+  ],
+  "category": "production"
+}

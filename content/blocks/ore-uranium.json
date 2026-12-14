@@ -1,0 +1,8 @@
+{
+  "type": "OreBlock",
+  "name": "ore-uranium",
+  "itemDrop": "uranium",
+  "oreDefault": true,
+  "oreThreshold": 1,
+  "oreScale": 28
+}

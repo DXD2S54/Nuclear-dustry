@@ -1,0 +1,14 @@
+{
+  "type": "ArmoredConveyor",
+  "name": "shielded-conveyor",
+  "localizedName": "Shielded Conveyor",
+  "description": "Konveyor tertutup berlapis pelindung untuk menyalurkan material beradioaktivitas tinggi.",
+  "health": 220,
+  "speed": 0.06,
+  "displayedSpeed": 8,
+  "requirements": [
+    { "item": "titanium", "amount": 2 },
+    { "item": "graphite", "amount": 1 }
+  ],
+  "category": "distribution"
+}

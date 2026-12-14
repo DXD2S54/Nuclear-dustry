@@ -1,0 +1,39 @@
+{
+  "type": "GenericCrafter",
+  "name": "uranium-purifier",
+  "localizedName": "Uranium Purifier",
+  "description": "Meningkatkan kemurnian Uranium 33,33% menjadi 66,66% secara lambat dengan pendingin Cryofluid.",
+  "size": 3,
+  "health": 1300,
+  "hasPower": true,
+  "hasItems": true,
+  "hasLiquids": true,
+  "craftTime": 540,
+  "updateEffect": "smeltsmoke",
+  "consumes": {
+    "power": 50,
+    "items": {
+      "items": [
+        { "item": "uranium-33", "amount": 2 },
+        { "item": "ruby", "amount": 1 }
+      ]
+    },
+    "liquids": {
+      "liquids": [
+        { "liquid": "cryofluid", "amount": 0.3 }
+      ]
+    }
+  },
+  "outputItem": {
+    "item": "uranium-66",
+    "amount": 1
+  },
+  "requirements": [
+    { "item": "lead", "amount": 180 },
+    { "item": "graphite", "amount": 140 },
+    { "item": "titanium", "amount": 120 },
+    { "item": "ruby", "amount": 50 }
+  ],
+  "category": "crafting",
+  "research": "uranium-drill"
+}

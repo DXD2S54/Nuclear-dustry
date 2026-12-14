@@ -1,0 +1,14 @@
+{
+  "type": "Wall",
+  "name": "ruby-wall-large",
+  "localizedName": "Dinding Ruby Besar",
+  "description": "Dinding ruby berukuran 2x2 dengan daya tahan lebih tinggi untuk melindungi area pertahanan utama.",
+  "size": 2,
+  "health": 4600,
+  "armor": 4,
+  "requirements": [
+    { "item": "ruby", "amount": 24 }
+  ],
+  "category": "defense",
+  "research": "ruby-wall"
+}

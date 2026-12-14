@@ -1,0 +1,34 @@
+{
+  "type": "ForceProjector",
+  "name": "uranium-shield-generator",
+  "localizedName": "Uranium Shield Generator",
+  "description": "Generator perisai kubah berdaya tinggi. Dapat diperkuat dengan Phase Fabric untuk memperluas radius dan meningkatkan ketahanan perisai.",
+  "size": 3,
+  "health": 1900,
+  "hasItems": true,
+  "hasPower": true,
+  "itemCapacity": 10,
+  "radius": 200,
+  "shieldHealth": 5000,
+  "cooldownNormal": 1.75,
+  "cooldownBrokenBase": 0.35,
+  "phaseUseTime": 350,
+  "phaseRadiusBoost": 45,
+  "phaseShieldBoost": 1400,
+  "consumes": {
+    "power": 12,
+    "items": {
+      "items": [
+        { "item": "phase-fabric", "amount": 1, "optional": true }
+      ]
+    }
+  },
+  "requirements": [
+    { "item": "titanium", "amount": 240 },
+    { "item": "graphite", "amount": 190 },
+    { "item": "ruby", "amount": 85 },
+    { "item": "uranium-33", "amount": 20 }
+  ],
+  "category": "effect",
+  "research": "uranium-drill"
+}

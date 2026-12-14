@@ -1,0 +1,31 @@
+{
+  "type": "GenericCrafter",
+  "name": "coin-press",
+  "localizedName": "Mesin Koin Emas",
+  "description": "Mencetak logam emas menjadi koin emas siap pakai.",
+  "size": 2,
+  "health": 900,
+  "hasItems": true,
+  "hasPower": true,
+  "craftTime": 45,
+  "itemCapacity": 20,
+  "consumes": {
+    "power": 6,
+    "items": {
+      "items": [
+        { "item": "gold", "amount": 2 }
+      ]
+    }
+  },
+  "outputItem": {
+    "item": "gold-coin",
+    "amount": 1
+  },
+  "requirements": [
+    { "item": "titanium", "amount": 90 },
+    { "item": "silicon", "amount": 70 },
+    { "item": "graphite", "amount": 45 }
+  ],
+  "category": "crafting",
+  "research": "ruby-press"
+}

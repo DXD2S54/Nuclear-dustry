@@ -1,0 +1,32 @@
+{
+  "type": "GenericCrafter",
+  "name": "uranium-explosion-forge",
+  "localizedName": "Uranium Explosion Forge",
+  "description": "Fasilitas perakitan hulu ledak Uranium Explosion berdaya hancur tinggi. Membutuhkan Uranium 66,66%, Pyratite, Ruby, serta waktu dan daya besar.",
+  "size": 3,
+  "health": 1500,
+  "hasItems": true,
+  "hasPower": true,
+  "craftTime": 165,
+  "outputItem": {
+    "item": "uranium-explosion",
+    "amount": 1
+  },
+  "consumes": {
+    "power": 38,
+    "items": {
+      "items": [
+        { "item": "uranium-66", "amount": 1 },
+        { "item": "pyratite", "amount": 2 },
+        { "item": "ruby", "amount": 5 }
+      ]
+    }
+  },
+  "requirements": [
+    { "item": "titanium", "amount": 220 },
+    { "item": "graphite", "amount": 180 },
+    { "item": "ruby", "amount": 85 }
+  ],
+  "category": "crafting",
+  "research": "uranium-drill"
+}

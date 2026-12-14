@@ -1,0 +1,37 @@
+{
+  "type": "ConsumeGenerator",
+  "name": "hyper-uranium-reactor",
+  "localizedName": "Hyper Uranium Reactor",
+  "description": "Pembangkit daya nuklir skala ekstrem berbahan bakar Uranium 99,99%. Kekurangan cairan pendingin Cryofluid atau kehancuran reaktor akan memicu ledakan dahsyat.",
+  "size": 4,
+  "health": 2600,
+  "hasPower": true,
+  "hasItems": true,
+  "hasLiquids": true,
+  "itemDuration": 240,
+  "powerProduction": 420,
+  "heating": 0.02,
+  "coolantPower": 0.5,
+  "explosionDamage": 4500,
+  "explosionRadius": 80,
+  "consumes": {
+    "items": {
+      "items": [
+        { "item": "uranium-99", "amount": 1 }
+      ]
+    },
+    "liquids": {
+      "liquids": [
+        { "liquid": "cryofluid", "amount": 0.9 }
+      ]
+    }
+  },
+  "requirements": [
+    { "item": "lead", "amount": 280 },
+    { "item": "graphite", "amount": 220 },
+    { "item": "titanium", "amount": 200 },
+    { "item": "ruby", "amount": 95 }
+  ],
+  "category": "power",
+  "research": "uranium-drill"
+}

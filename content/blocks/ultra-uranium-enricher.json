@@ -1,0 +1,39 @@
+{
+  "type": "GenericCrafter",
+  "name": "ultra-uranium-enricher",
+  "localizedName": "Ultra Uranium Enricher",
+  "description": "Mesin pengayaan akhir untuk memurnikan Uranium 66,66% menjadi 99,99% dengan kebutuhan daya dan Cryofluid yang sangat tinggi.",
+  "size": 4,
+  "health": 1600,
+  "hasPower": true,
+  "hasItems": true,
+  "hasLiquids": true,
+  "craftTime": 900,
+  "updateEffect": "smeltsmoke",
+  "consumes": {
+    "power": 80,
+    "items": {
+      "items": [
+        { "item": "uranium-66", "amount": 2 },
+        { "item": "ruby", "amount": 2 }
+      ]
+    },
+    "liquids": {
+      "liquids": [
+        { "liquid": "cryofluid", "amount": 0.5 }
+      ]
+    }
+  },
+  "outputItem": {
+    "item": "uranium-99",
+    "amount": 1
+  },
+  "requirements": [
+    { "item": "lead", "amount": 220 },
+    { "item": "graphite", "amount": 170 },
+    { "item": "titanium", "amount": 150 },
+    { "item": "ruby", "amount": 70 }
+  ],
+  "category": "crafting",
+  "research": "uranium-drill"
+}

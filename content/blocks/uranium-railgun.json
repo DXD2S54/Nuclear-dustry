@@ -1,0 +1,89 @@
+{
+  "type": "ItemTurret",
+  "name": "uranium-railgun",
+  "localizedName": "Uranium Railgun",
+  "description": "Meriam rel berdaya tinggi dengan tembakan lambat namun mematikan. Mendukung Heavy Slug, Alloy Slug penembus banyak target, maupun amunisi Uranium Explosion berdaya ledak area luas. Dapat diberi cairan pendingin untuk mempercepat reload.",
+  "size": 3,
+  "health": 2400,
+  "reload": 110,
+  "range": 280,
+  "shootCone": 12,
+  "rotateSpeed": 2.4,
+  "hasPower": true,
+  "hasLiquids": true,
+  "coolantMultiplier": 1.4,
+  "shootSound": "railgun-shot",
+  "shootSoundVolume": 1.2,
+  "soundPitchMin": 0.9,
+  "soundPitchMax": 1.05,
+  "consumes": {
+    "power": 55,
+    "liquid": {
+      "liquid": "cryofluid",
+      "amount": 0.4,
+      "optional": true
+    }
+  },
+  "ammoTypes": {
+    "heavy-slug": {
+      "speed": 30,
+      "damage": 350,
+      "lifetime": 20,
+      "width": 10,
+      "height": 22,
+      "reloadMultiplier": 1.15,
+      "ammoMultiplier": 2,
+      "frontColor": "d0d8ff",
+      "backColor": "6d7cff",
+      "hitEffect": "blastExplosion",
+      "despawnEffect": "blastExplosion",
+      "hitShake": 2.5
+    },
+    "alloy-slug": {
+      "speed": 35,
+      "damage": 550,
+      "lifetime": 18,
+      "width": 11,
+      "height": 26,
+      "pierce": true,
+      "pierceCap": 7,
+      "reloadMultiplier": 0.95,
+      "ammoMultiplier": 2,
+      "frontColor": "ffe699",
+      "backColor": "e09f3e",
+      "hitEffect": "hitBulletColor",
+      "despawnEffect": "hitBulletColor",
+      "hitSound": "alloy-hit",
+      "hitShake": 3.5
+    },
+    "uranium-explosion": {
+      "speed": 30,
+      "damage": 400,
+      "splashDamage": 1500,
+      "splashDamageRadius": 68,
+      "lifetime": 25,
+      "width": 14,
+      "height": 26,
+      "reloadMultiplier": 0.65,
+      "ammoMultiplier": 1,
+      "frontColor": "b8ffbe",
+      "backColor": "39e650",
+      "hitEffect": "massiveExplosion",
+      "despawnEffect": "massiveExplosion",
+      "shootSound": "railgun-shot",
+      "hitSound": "uranium-boom",
+      "despawnSound": "uranium-boom",
+      "hitShake": 8,
+      "despawnShake": 8
+    }
+  },
+  "requirements": [
+    { "item": "titanium", "amount": 320 },
+    { "item": "graphite", "amount": 260 },
+    { "item": "surge-alloy", "amount": 140 },
+    { "item": "ruby", "amount": 130 },
+    { "item": "uranium-33", "amount": 60 }
+  ],
+  "category": "turret",
+  "research": "uranium-drill"
+}

@@ -1,0 +1,12 @@
+{
+  "type": "Wall",
+  "name": "Ruby Wall",
+  "description": "Tembok pertahanan kokoh yang terbuat dari Ruby.",
+  "health": 1200,
+  "size": 1,
+  "requirements": [
+    "ruby-mod-ruby/6"
+  ],
+  "category": "defense",
+  "research": "copper-wall"
+}

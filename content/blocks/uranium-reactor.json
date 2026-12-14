@@ -1,0 +1,51 @@
+{
+  "type": "ConsumeGenerator",
+  "name": "uranium-reactor",
+  "localizedName": "Uranium Reactor",
+  "description": "Pembangkit daya nuklir berkapasitas sangat tinggi menggunakan Uranium dan pendingin Cryofluid.",
+  "size": 3,
+  "health": 1500,
+  "hasPower": true,
+  "hasItems": true,
+  "hasLiquids": true,
+  "itemDuration": 120,
+  "powerProduction": 95,
+  "consumes": {
+    "items": {
+      "items": [
+        {
+          "item": "uranium",
+          "amount": 1
+        }
+      ]
+    },
+    "liquids": {
+      "liquids": [
+        {
+          "liquid": "cryofluid",
+          "amount": 0.1
+        }
+      ]
+    }
+  },
+  "requirements": [
+    {
+      "item": "lead",
+      "amount": 160
+    },
+    {
+      "item": "graphite",
+      "amount": 130
+    },
+    {
+      "item": "titanium",
+      "amount": 110
+    },
+    {
+      "item": "ruby",
+      "amount": 45
+    }
+  ],
+  "category": "power",
+  "research": "uranium-drill"
+}

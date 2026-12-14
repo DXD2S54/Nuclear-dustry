@@ -1,0 +1,30 @@
+{
+  "type": "GenericCrafter",
+  "name": "gold-shop-alloy-slug",
+  "localizedName": "Toko Alloy Slug",
+  "description": "Menukarkan Koin Emas menjadi Alloy Slug untuk amunisi berat.",
+  "size": 2,
+  "health": 1200,
+  "hasItems": true,
+  "hasPower": false,
+  "craftTime": 50,
+  "itemCapacity": 24,
+  "consumes": {
+    "items": {
+      "items": [
+        { "item": "gold-coin", "amount": 10 }
+      ]
+    }
+  },
+  "outputItem": {
+    "item": "alloy-slug",
+    "amount": 6
+  },
+  "requirements": [
+    { "item": "titanium", "amount": 130 },
+    { "item": "graphite", "amount": 100 },
+    { "item": "ruby", "amount": 40 }
+  ],
+  "category": "crafting",
+  "research": "coin-press"
+}

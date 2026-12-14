@@ -1,0 +1,30 @@
+{
+  "type": "GenericCrafter",
+  "name": "gold-shop-surge",
+  "localizedName": "Toko Surge Alloy",
+  "description": "Menukarkan Koin Emas menjadi Surge Alloy dengan harga tinggi.",
+  "size": 2,
+  "health": 1200,
+  "hasItems": true,
+  "hasPower": false,
+  "craftTime": 50,
+  "itemCapacity": 24,
+  "consumes": {
+    "items": {
+      "items": [
+        { "item": "gold-coin", "amount": 8 }
+      ]
+    }
+  },
+  "outputItem": {
+    "item": "surge-alloy",
+    "amount": 5
+  },
+  "requirements": [
+    { "item": "titanium", "amount": 130 },
+    { "item": "graphite", "amount": 100 },
+    { "item": "ruby", "amount": 35 }
+  ],
+  "category": "crafting",
+  "research": "coin-press"
+}

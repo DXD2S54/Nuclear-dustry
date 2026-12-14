@@ -1,0 +1,26 @@
+{
+  "type": "GenericCrafter",
+  "name": "gunpowder-mixer",
+  "localizedName": "Gunpowder Mixer",
+  "description": "Mencampur bahan mentah menjadi bubuk mesiu.",
+  "size": 2,
+  "health": 450,
+  "hasPower": true,
+  "hasItems": true,
+  "craftTime": 45,
+  "outputItem": { "item": "gunpowder", "amount": 2 },
+  "consumes": {
+    "power": 3,
+    "items": {
+      "items": [
+        { "item": "coal", "amount": 2 },
+        { "item": "pyratite", "amount": 1 }
+      ]
+    }
+  },
+  "requirements": [
+    { "item": "copper", "amount": 45 },
+    { "item": "lead", "amount": 35 }
+  ],
+  "category": "crafting"
+}
