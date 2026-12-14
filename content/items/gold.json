@@ -1,0 +1,9 @@
+{
+  "type": "item",
+  "name": "gold",
+  "localizedName": "Emas",
+  "description": "Logam emas mentah hasil penambangan yang dapat dicetak menjadi koin emas.",
+  "color": "ffd166",
+  "hardness": 5,
+  "cost": 1.2
+}
