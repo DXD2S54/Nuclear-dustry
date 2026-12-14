@@ -1,0 +1,19 @@
+{
+  "generator": {
+    "defaultItems": [
+      "copper",
+      "lead",
+      "graphite",
+      "titanium"
+    ],
+    "oreBlocks": [
+      "ore-copper",
+      "ore-lead",
+      "ore-coal",
+      "ore-titanium",
+      "ore-thorium",
+      "ore-uranium",
+      "ore-gold"
+    ]
+  }
+}
