@@ -1,0 +1,41 @@
+{
+  "type": "ItemTurret",
+  "name": "coin-gun",
+  "localizedName": "Coin Gun",
+  "description": "Menembakkan koin emas berkecepatan tinggi dengan daya rusak besar.",
+  "size": 3,
+  "health": 1750,
+  "range": 310,
+  "reload": 35,
+  "maxAmmo": 40,
+  "ammoPerShot": 1,
+  "rotateSpeed": 3.2,
+  "inaccuracy": 1,
+  "targetAir": true,
+  "targetGround": true,
+  "consumes": {
+    "power": 18
+  },
+  "requirements": [
+    { "item": "titanium", "amount": 140 },
+    { "item": "graphite", "amount": 110 },
+    { "item": "silicon", "amount": 100 }
+  ],
+  "category": "turret",
+  "research": "coin-press",
+  "ammoTypes": {
+    "gold-coin": {
+      "type": "BasicBulletType",
+      "speed": 15,
+      "damage": 420,
+      "splashDamage": 120,
+      "splashDamageRadius": 28,
+      "lifetime": 22,
+      "width": 10,
+      "height": 14,
+      "ammoMultiplier": 1,
+      "frontColor": "ffd54f",
+      "backColor": "f5b700"
+    }
+  }
+}
