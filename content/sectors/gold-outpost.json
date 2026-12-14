@@ -1,0 +1,15 @@
+{
+  "localizedName": "Pos Tambang Emas",
+  "description": "Sektor kustom dengan deposit emas dan uranium langka.",
+  "planet": "serpulo",
+  "sector": 875,
+  "captureWave": 25,
+  "difficulty": 6,
+  "research": {
+    "parent": "nuclear-production",
+    "requirements": [
+      { "item": "silicon", "amount": 200 },
+      { "item": "titanium", "amount": 200 }
+    ]
+  }
+}
